@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"C1, C2, C3, C4, C5, C6, C7, C8, C9",0805,9,100n,
+"D1, D10, D11, D12, D13, D14, D15, D16, D17, D18, D19, D2, D20, D21, D3, D4, D5, D6, D7, D8, D9",LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm,21,WS2812B,
+J1,PinHeader_1x03_P2.54mm_Horizontal,1,Conn_01x03_Pin,
+J2,PinSocket_1x03_P2.54mm_Horizontal,1,Conn_01x03_Pin,
+U1,SOT-23-6_Handsoldering,1,74LVC2G04,
