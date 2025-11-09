@@ -507,7 +507,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "neopixel 21 segment.step",
       "svg": "",
       "vrml": ""
     },

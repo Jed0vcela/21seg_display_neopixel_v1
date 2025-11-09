@@ -4199,7 +4199,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "87b8b268-cda5-4c49-92b9-570f296df6d3")
-		(at 120.31849 114.396195 180)
+		(at 120.5 114 180)
 		(descr "5.0mm x 5.0mm Addressable RGB LED NeoPixel, https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf")
 		(tags "LED RGB NeoPixel PLCC-4 5050")
 		(property "Reference" "D17"
@@ -5627,7 +5627,7 @@
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "dad469b0-aa62-4276-bc23-6058774f301d")
-		(at 78.81849 112.396195 180)
+		(at 79.5 114 180)
 		(descr "5.0mm x 5.0mm Addressable RGB LED NeoPixel, https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf")
 		(tags "LED RGB NeoPixel PLCC-4 5050")
 		(property "Reference" "D13"
